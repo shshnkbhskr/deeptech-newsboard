@@ -1,0 +1,815 @@
+- generic [ref=e2]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#content-area"
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e9]:
+        - paragraph [ref=e11]:
+          - text: Join us May 13th & May 14th at Interrupt, the Agent Conference by LangChain.
+          - link "Buy tickets >" [ref=e12] [cursor=pointer]:
+            - /url: https://interrupt.langchain.com/
+        - button "Dismiss banner" [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+      - generic [ref=e18]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - link "Docs by LangChain home page light logo" [ref=e23] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e24]: Docs by LangChain home page
+              - img "light logo" [ref=e25]
+            - button "https://mintlify.s3.us-west-1.amazonaws.com/langchain-5e9cc07a/images/brand/langchain-icon.png Open source" [ref=e26] [cursor=pointer]:
+              - img "https://mintlify.s3.us-west-1.amazonaws.com/langchain-5e9cc07a/images/brand/langchain-icon.png" [ref=e27]
+              - generic "Open source" [ref=e28]
+              - img [ref=e29]
+          - button "Open search" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e37]: Search...
+            - generic [ref=e38]: ⌘K
+          - generic [ref=e39]:
+            - navigation [ref=e41]:
+              - list [ref=e42]:
+                - listitem [ref=e43]:
+                  - link "GitHub" [ref=e44] [cursor=pointer]:
+                    - /url: https://github.com/langchain-ai
+                    - img [ref=e45]
+                    - text: GitHub
+                - listitem [ref=e46]:
+                  - link "Try LangSmith" [ref=e47] [cursor=pointer]:
+                    - /url: https://smith.langchain.com/
+                    - generic [ref=e49]:
+                      - generic [ref=e50]: Try LangSmith
+                      - img [ref=e51]
+            - button "Toggle dark mode" [ref=e53] [cursor=pointer]:
+              - img [ref=e54]
+        - generic [ref=e62]:
+          - link "Deep Agents" [ref=e63] [cursor=pointer]:
+            - /url: /oss/python/deepagents/overview
+            - text: Deep Agents
+          - link "LangChain" [ref=e65] [cursor=pointer]:
+            - /url: /oss/python/langchain/overview
+            - text: LangChain
+          - link "LangGraph" [ref=e67] [cursor=pointer]:
+            - /url: /oss/python/langgraph/overview
+            - text: LangGraph
+          - link "Integrations" [ref=e69] [cursor=pointer]:
+            - /url: /oss/python/integrations/providers/overview
+            - text: Integrations
+          - link "Learn" [ref=e71] [cursor=pointer]:
+            - /url: /oss/python/learn
+            - text: Learn
+          - link "Reference" [ref=e73] [cursor=pointer]:
+            - /url: /oss/python/reference/overview
+            - text: Reference
+          - link "Contribute" [ref=e75] [cursor=pointer]:
+            - /url: /oss/python/contributing/overview
+            - text: Contribute
+    - generic [ref=e77]:
+      - generic [ref=e80]:
+        - button "Python" [ref=e82] [cursor=pointer]:
+          - img [ref=e84]
+          - paragraph [ref=e86]: Python
+          - img [ref=e87]
+        - list
+        - list [ref=e89]:
+          - listitem [ref=e90]:
+            - link "Overview" [ref=e91] [cursor=pointer]:
+              - /url: /oss/python/langchain/overview
+              - generic [ref=e94]: Overview
+        - generic [ref=e97]:
+          - heading "Get started" [level=5] [ref=e99]
+          - list [ref=e100]:
+            - listitem [ref=e101]:
+              - link "Install" [ref=e102] [cursor=pointer]:
+                - /url: /oss/python/langchain/install
+                - generic [ref=e105]: Install
+            - listitem [ref=e106]:
+              - link "Quickstart" [ref=e107] [cursor=pointer]:
+                - /url: /oss/python/langchain/quickstart
+                - generic [ref=e110]: Quickstart
+            - listitem [ref=e111]:
+              - link "Changelog" [ref=e112] [cursor=pointer]:
+                - /url: https://docs.langchain.com/oss/python/releases/changelog
+                - generic [ref=e113]:
+                  - generic [ref=e115]: Changelog
+                  - img [ref=e117]
+            - listitem [ref=e119]:
+              - link "Philosophy" [ref=e120] [cursor=pointer]:
+                - /url: /oss/python/langchain/philosophy
+                - generic [ref=e123]: Philosophy
+        - generic [ref=e126]:
+          - heading "Core components" [level=5] [ref=e128]
+          - list [ref=e129]:
+            - listitem [ref=e130]:
+              - link "Agents" [ref=e131] [cursor=pointer]:
+                - /url: /oss/python/langchain/agents
+                - generic [ref=e134]: Agents
+            - listitem [ref=e135]:
+              - link "Models" [ref=e136] [cursor=pointer]:
+                - /url: /oss/python/langchain/models
+                - generic [ref=e139]: Models
+            - listitem [ref=e140]:
+              - link "Messages" [ref=e141] [cursor=pointer]:
+                - /url: /oss/python/langchain/messages
+                - generic [ref=e144]: Messages
+            - listitem [ref=e145]:
+              - link "Tools" [ref=e146] [cursor=pointer]:
+                - /url: /oss/python/langchain/tools
+                - generic [ref=e149]: Tools
+            - listitem [ref=e150]:
+              - link "Short-term memory" [ref=e151] [cursor=pointer]:
+                - /url: /oss/python/langchain/short-term-memory
+                - generic [ref=e154]: Short-term memory
+            - listitem [ref=e155]:
+              - link "Streaming" [ref=e156] [cursor=pointer]:
+                - /url: /oss/python/langchain/streaming
+                - generic [ref=e159]: Streaming
+            - listitem [ref=e160]:
+              - link "Structured output" [ref=e161] [cursor=pointer]:
+                - /url: /oss/python/langchain/structured-output
+                - generic [ref=e164]: Structured output
+        - generic [ref=e167]:
+          - heading "Middleware" [level=5] [ref=e169]
+          - list [ref=e170]:
+            - listitem [ref=e171]:
+              - link "Overview" [ref=e172] [cursor=pointer]:
+                - /url: /oss/python/langchain/middleware/overview
+                - generic [ref=e175]: Overview
+            - listitem [ref=e176]:
+              - link "Prebuilt middleware" [ref=e177] [cursor=pointer]:
+                - /url: /oss/python/langchain/middleware/built-in
+                - generic [ref=e180]: Prebuilt middleware
+            - listitem [ref=e181]:
+              - link "Custom middleware" [ref=e182] [cursor=pointer]:
+                - /url: /oss/python/langchain/middleware/custom
+                - generic [ref=e185]: Custom middleware
+        - generic [ref=e188]:
+          - heading "Frontend" [level=5] [ref=e190]
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - link "Overview" [ref=e193] [cursor=pointer]:
+                - /url: /oss/python/langchain/frontend/overview
+                - generic [ref=e196]: Overview
+            - listitem [ref=e197]:
+              - button "Toggle Patterns section" [ref=e198] [cursor=pointer]:
+                - generic [ref=e199]: Patterns
+                - img [ref=e201]
+            - listitem [ref=e203]:
+              - button "Toggle Integrations section" [ref=e204] [cursor=pointer]:
+                - generic [ref=e205]: Integrations
+                - img [ref=e207]
+        - generic [ref=e211]:
+          - heading "Advanced usage" [level=5] [ref=e213]
+          - list [ref=e214]:
+            - listitem [ref=e215]:
+              - link "Guardrails" [ref=e216] [cursor=pointer]:
+                - /url: /oss/python/langchain/guardrails
+                - generic [ref=e219]: Guardrails
+            - listitem [ref=e220]:
+              - link "Runtime" [ref=e221] [cursor=pointer]:
+                - /url: /oss/python/langchain/runtime
+                - generic [ref=e224]: Runtime
+            - listitem [ref=e225]:
+              - link "Context engineering" [ref=e226] [cursor=pointer]:
+                - /url: /oss/python/langchain/context-engineering
+                - generic [ref=e229]: Context engineering
+            - listitem [ref=e230]:
+              - link "Model Context Protocol (MCP)" [ref=e231] [cursor=pointer]:
+                - /url: /oss/python/langchain/mcp
+                - generic [ref=e234]: Model Context Protocol (MCP)
+            - listitem [ref=e235]:
+              - link "Human-in-the-loop" [ref=e236] [cursor=pointer]:
+                - /url: /oss/python/langchain/human-in-the-loop
+                - generic [ref=e239]: Human-in-the-loop
+            - listitem [ref=e240]:
+              - button "Toggle Multi-agent section" [ref=e241] [cursor=pointer]:
+                - generic [ref=e242]: Multi-agent
+                - img [ref=e244]
+            - listitem [ref=e246]:
+              - link "Retrieval" [ref=e247] [cursor=pointer]:
+                - /url: /oss/python/langchain/retrieval
+                - generic [ref=e250]: Retrieval
+            - listitem [ref=e251]:
+              - link "Long-term memory" [ref=e252] [cursor=pointer]:
+                - /url: /oss/python/langchain/long-term-memory
+                - generic [ref=e255]: Long-term memory
+        - generic [ref=e258]:
+          - heading "Agent development" [level=5] [ref=e260]
+          - list [ref=e261]:
+            - listitem [ref=e262]:
+              - link "LangSmith Studio" [ref=e263] [cursor=pointer]:
+                - /url: /oss/python/langchain/studio
+                - generic [ref=e266]: LangSmith Studio
+            - listitem [ref=e267]:
+              - button "Toggle Test section" [ref=e268] [cursor=pointer]:
+                - generic [ref=e269]: Test
+                - img [ref=e271]
+            - listitem [ref=e273]:
+              - link "Agent Chat UI" [ref=e274] [cursor=pointer]:
+                - /url: /oss/python/langchain/ui
+                - generic [ref=e277]: Agent Chat UI
+        - generic [ref=e280]:
+          - heading "Deploy with LangSmith" [level=5] [ref=e282]
+          - list [ref=e283]:
+            - listitem [ref=e284]:
+              - link "Deployment" [ref=e285] [cursor=pointer]:
+                - /url: /oss/python/langchain/deploy
+                - generic [ref=e288]: Deployment
+            - listitem [ref=e289]:
+              - link "Observability" [ref=e290] [cursor=pointer]:
+                - /url: /oss/python/langchain/observability
+                - generic [ref=e293]: Observability
+      - generic [ref=e294]:
+        - generic [ref=e296]:
+          - banner [ref=e297]:
+            - generic [ref=e298]:
+              - link "Get started" [ref=e301] [cursor=pointer]:
+                - /url: /oss/python/langchain/install
+              - generic [ref=e302]:
+                - heading "Quickstart" [level=1] [ref=e303]
+                - generic [ref=e304]:
+                  - button "Copy page" [ref=e305] [cursor=pointer]:
+                    - generic [ref=e306]:
+                      - img [ref=e307]
+                      - generic [ref=e310]: Copy page
+                  - button "More actions" [ref=e311] [cursor=pointer]:
+                    - img [ref=e312]
+          - generic [ref=e314]:
+            - generic [ref=e315]: This quickstart shows you how to create a fully functional AI agent in just a few minutes.
+            - generic [ref=e316]:
+              - img "Tip" [ref=e318]
+              - generic [ref=e320]:
+                - strong [ref=e322]: Using an AI coding assistant?
+                - list [ref=e323]:
+                  - listitem [ref=e324]:
+                    - text: Install the
+                    - link "LangChain Docs MCP server" [ref=e325] [cursor=pointer]:
+                      - /url: /use-these-docs
+                    - text: to give your agent access to up-to-date LangChain documentation and examples.
+                  - listitem [ref=e326]:
+                    - text: Install
+                    - link "LangChain Skills" [ref=e327] [cursor=pointer]:
+                      - /url: https://github.com/langchain-ai/langchain-skills
+                    - text: to improve your agent’s performance on LangChain ecosystem tasks.
+            - heading "Navigate to header Install dependencies" [level=2] [ref=e328]:
+              - link "Navigate to header" [ref=e329] [cursor=pointer]:
+                - /url: "#install-dependencies"
+                - img [ref=e331]
+              - generic [ref=e333] [cursor=pointer]: Install dependencies
+            - generic [ref=e334]: "Install the following packages to follow along:"
+            - generic [ref=e335]:
+              - generic [ref=e336]:
+                - tablist [ref=e337]:
+                  - tab "uv" [selected] [ref=e338] [cursor=pointer]:
+                    - generic [ref=e339]: uv
+                  - tab "pip" [ref=e341] [cursor=pointer]:
+                    - generic [ref=e342]: pip
+                  - tab "venv" [ref=e343] [cursor=pointer]:
+                    - generic [ref=e344]: venv
+                - button "Copy the contents from the code block" [ref=e347] [cursor=pointer]:
+                  - img [ref=e348]
+              - tabpanel "uv" [ref=e352]:
+                - code [ref=e356]:
+                  - generic [ref=e357]: uv init
+                  - generic [ref=e358]: uv add langchain deepagents
+                  - generic [ref=e359]: uv sync
+            - heading "Navigate to header Set up API keys" [level=2] [ref=e360]:
+              - link "Navigate to header" [ref=e361] [cursor=pointer]:
+                - /url: "#set-up-api-keys"
+                - img [ref=e363]
+              - generic [ref=e365] [cursor=pointer]: Set up API keys
+            - generic [ref=e366]:
+              - text: Get an API key from
+              - link "any supported model provider" [ref=e367] [cursor=pointer]:
+                - /url: /oss/python/integrations/providers/overview
+              - text: (for example, Google Gemini or OpenAI).
+            - generic [ref=e368]: "Set the API keys, for example:"
+            - generic [ref=e369]:
+              - tablist [ref=e370]:
+                - tab "OpenAI" [selected] [ref=e371] [cursor=pointer]:
+                  - generic [ref=e372]: OpenAI
+                - tab "Google Gemini" [ref=e373] [cursor=pointer]:
+                  - generic [ref=e374]: Google Gemini
+                - tab "Claude (Anthropic)" [ref=e375] [cursor=pointer]:
+                  - generic [ref=e376]: Claude (Anthropic)
+                - tab "OpenRouter" [ref=e377] [cursor=pointer]:
+                  - generic [ref=e378]: OpenRouter
+                - tab "Fireworks" [ref=e379] [cursor=pointer]:
+                  - generic [ref=e380]: Fireworks
+                - tab "Baseten" [ref=e381] [cursor=pointer]:
+                  - generic [ref=e382]: Baseten
+                - tab "Ollama" [ref=e383] [cursor=pointer]:
+                  - generic [ref=e384]: Ollama
+                - tab "Azure" [ref=e385] [cursor=pointer]:
+                  - generic [ref=e386]: Azure
+                - tab "AWS Bedrock" [ref=e387] [cursor=pointer]:
+                  - generic [ref=e388]: AWS Bedrock
+                - tab "HuggingFace" [ref=e389] [cursor=pointer]:
+                  - generic [ref=e390]: HuggingFace
+                - tab "Other" [ref=e391] [cursor=pointer]:
+                  - generic [ref=e392]: Other
+              - tabpanel "OpenAI Google Gemini Claude (Anthropic) OpenRouter Fireworks Baseten Ollama Azure AWS Bedrock HuggingFace Other Copy the contents from the code block export OPENAI_API_KEY=\"your-api-key\"" [ref=e394]:
+                - generic [ref=e395]:
+                  - button "Copy the contents from the code block" [ref=e398] [cursor=pointer]:
+                    - img [ref=e399]
+                  - code [ref=e405]:
+                    - generic [ref=e406]: export OPENAI_API_KEY="your-api-key"
+            - heading "Navigate to header Build a basic agent" [level=2] [ref=e407]:
+              - link "Navigate to header" [ref=e408] [cursor=pointer]:
+                - /url: "#build-a-basic-agent"
+                - img [ref=e410]
+              - generic [ref=e412] [cursor=pointer]: Build a basic agent
+            - generic [ref=e413]: "Start by creating a simple agent that can answer questions and call tools. The agent in this example uses the chosen language model, a basic weather function as a tool, and a simple prompt to guide its behavior:"
+            - generic [ref=e414]:
+              - generic [ref=e415]:
+                - tablist [ref=e416]:
+                  - tab "OpenAI" [selected] [ref=e417] [cursor=pointer]:
+                    - generic [ref=e418]: OpenAI
+                  - tab "Google Gemini" [ref=e420] [cursor=pointer]:
+                    - generic [ref=e421]: Google Gemini
+                  - tab "Claude (Anthropic)" [ref=e422] [cursor=pointer]:
+                    - generic [ref=e423]: Claude (Anthropic)
+                  - tab "OpenRouter" [ref=e424] [cursor=pointer]:
+                    - generic [ref=e425]: OpenRouter
+                  - tab "Fireworks" [ref=e426] [cursor=pointer]:
+                    - generic [ref=e427]: Fireworks
+                  - tab "Baseten" [ref=e428] [cursor=pointer]:
+                    - generic [ref=e429]: Baseten
+                  - tab "Ollama" [ref=e430] [cursor=pointer]:
+                    - generic [ref=e431]: Ollama
+                  - tab "Azure" [ref=e432] [cursor=pointer]:
+                    - generic [ref=e433]: Azure
+                  - tab "AWS Bedrock" [ref=e434] [cursor=pointer]:
+                    - generic [ref=e435]: AWS Bedrock
+                  - tab "HuggingFace" [ref=e436] [cursor=pointer]:
+                    - generic [ref=e437]: HuggingFace
+                - button "Copy the contents from the code block" [ref=e440] [cursor=pointer]:
+                  - img [ref=e441]
+              - tabpanel "OpenAI" [ref=e445]:
+                - code [ref=e449]:
+                  - generic [ref=e450]: from langchain.agents import create_agent
+                  - generic [ref=e451]: "def get_weather(city: str) -> str:"
+                  - generic [ref=e452]: "\"\"\"Get weather for a given city.\"\"\""
+                  - generic [ref=e453]: "return f\"It's always sunny in {city}!\""
+                  - generic [ref=e454]: agent = create_agent(
+                  - generic [ref=e455]: model="openai:gpt-5.4",
+                  - generic [ref=e456]: tools=[get_weather],
+                  - generic [ref=e457]: system_prompt="You are a helpful assistant",
+                  - generic [ref=e458]: )
+                  - generic [ref=e459]: result = agent.invoke(
+                  - generic [ref=e460]: "{\"messages\": [{\"role\": \"user\", \"content\": \"What's the weather in San Francisco?\"}]}"
+                  - generic [ref=e461]: )
+                  - generic [ref=e462]: print(result["messages"][-1].content_blocks)
+            - generic [ref=e463]: When you run the code and prompt the agent to tell you about the weather in San Francisco, the agent uses that input and its available context. The agent understands that you are asking about the weather for the city San Francisco and therefore calls the weather tool with the provided city name.
+            - generic [ref=e464]:
+              - img "Tip" [ref=e466]
+              - generic [ref=e469]:
+                - text: You can use
+                - link "any supported model" [ref=e470] [cursor=pointer]:
+                  - /url: /oss/python/integrations/providers/overview
+                - text: by changing the model name in the code and setting up the appropriate API key.
+            - heading "Navigate to header Build a real-world agent" [level=2] [ref=e471]:
+              - link "Navigate to header" [ref=e472] [cursor=pointer]:
+                - /url: "#build-a-real-world-agent"
+                - img [ref=e474]
+              - generic [ref=e476] [cursor=pointer]: Build a real-world agent
+            - generic [ref=e477]: "In the following example you will build a research agent that can answer questions about text files. Along the way you will explore the following concepts:"
+            - list [ref=e478]:
+              - listitem [ref=e479]:
+                - strong [ref=e480]: Detailed system prompts
+                - text: for better agent behavior
+              - listitem [ref=e481]:
+                - strong [ref=e482]: Create tools
+                - text: that integrate with external data
+              - listitem [ref=e483]:
+                - strong [ref=e484]: Model configuration
+                - text: for consistent responses
+              - listitem [ref=e485]:
+                - strong [ref=e486]: Conversational memory
+                - text: for chat-like interactions
+              - listitem [ref=e487]:
+                - strong [ref=e488]: Deep Agents
+                - text: for built-in features
+              - listitem [ref=e489]:
+                - strong [ref=e490]: Testing
+                - text: your agent
+            - list [ref=e491]:
+              - listitem [ref=e492]:
+                - generic [ref=e495]:
+                  - generic [ref=e496]: "1"
+                  - link "Navigate to header" [ref=e498] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e500]
+                - generic [ref=e502]:
+                  - paragraph [ref=e503]: Define the system prompt
+                  - generic [ref=e504]:
+                    - generic [ref=e505]: "The system prompt defines your agent’s role and behavior. Keep it specific and actionable:"
+                    - generic [ref=e506]:
+                      - button "Copy the contents from the code block" [ref=e509] [cursor=pointer]:
+                        - img [ref=e510]
+                      - code [ref=e516]:
+                        - generic [ref=e517]: SYSTEM_PROMPT = """You are a literary data assistant.
+                        - generic [ref=e518]: "## Capabilities"
+                        - generic [ref=e519]: "- `fetch_text_from_url`: loads document text from a URL into the conversation."
+                        - generic [ref=e520]: Do not guess line counts or positions—ground them in tool results from the saved file."""
+              - listitem [ref=e521]:
+                - generic [ref=e524]:
+                  - generic [ref=e525]: "2"
+                  - link "Navigate to header" [ref=e527] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e529]
+                - generic [ref=e531]:
+                  - paragraph [ref=e532]: Create tools
+                  - generic [ref=e533]:
+                    - generic [ref=e534]:
+                      - link "Tools" [ref=e535] [cursor=pointer]:
+                        - /url: /oss/python/langchain/tools
+                      - text: let a model interact with external systems by calling functions you define. Tools can depend on
+                      - link "runtime context" [ref=e536] [cursor=pointer]:
+                        - /url: /oss/python/langchain/runtime
+                      - text: and also interact with
+                      - link "agent memory" [ref=e537] [cursor=pointer]:
+                        - /url: /oss/python/langchain/short-term-memory
+                      - text: .
+                    - generic [ref=e538]: "This example uses a tool to load a document from a given URL:"
+                    - generic [ref=e539]:
+                      - button "Copy the contents from the code block" [ref=e542] [cursor=pointer]:
+                        - img [ref=e543]
+                      - code [ref=e549]:
+                        - generic [ref=e550]: import urllib.error
+                        - generic [ref=e551]: import urllib.request
+                        - generic [ref=e552]: from langchain.tools import tool
+                        - generic [ref=e553]: "@tool"
+                        - generic [ref=e554]: "def fetch_text_from_url(url: str) -> str:"
+                        - generic [ref=e555]: "\"\"\"Fetch the document from a URL."
+                        - generic [ref=e556]: "\"\"\""
+                        - generic [ref=e557]: req = urllib.request.Request(
+                        - generic [ref=e558]: url,
+                        - generic [ref=e559]: "headers={\"User-Agent\": \"Mozilla/5.0 (compatible; quickstart-research/1.0)\"},"
+                        - generic [ref=e560]: )
+                        - generic [ref=e561]: "try:"
+                        - generic [ref=e562]: "with urllib.request.urlopen(req, timeout=120) as resp:"
+                        - generic [ref=e563]: raw = resp.read()
+                        - generic [ref=e564]: "except urllib.error.URLError as e:"
+                        - generic [ref=e565]: "return f\"Fetch failed: {e}\""
+                        - generic [ref=e566]: text = raw.decode("utf-8", errors="replace")
+                        - generic [ref=e567]: return text
+                    - generic [ref=e568]:
+                      - img "Tip" [ref=e570]
+                      - generic [ref=e573]:
+                        - text: "Tools should be well-documented: their name, description, and argument names become part of the model’s prompt. LangChain’s"
+                        - link "@tool decorator" [ref=e574] [cursor=pointer]:
+                          - /url: https://reference.langchain.com/python/langchain-core/tools/convert/tool
+                          - code [ref=e575]: "@tool"
+                          - text: decorator
+                        - text: adds metadata and enables runtime injection with the
+                        - code [ref=e576]: ToolRuntime
+                        - text: parameter. Learn more in the
+                        - link "tools guide" [ref=e577] [cursor=pointer]:
+                          - /url: /oss/python/langchain/tools
+                        - text: .
+              - listitem [ref=e578]:
+                - generic [ref=e581]:
+                  - generic [ref=e582]: "3"
+                  - link "Navigate to header" [ref=e584] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e586]
+                - generic [ref=e588]:
+                  - paragraph [ref=e589]: Configure your model
+                  - generic [ref=e590]:
+                    - generic [ref=e591]:
+                      - text: Set up your
+                      - link "language model" [ref=e592] [cursor=pointer]:
+                        - /url: /oss/python/langchain/models
+                      - text: "with the right parameters for your use case. For example:"
+                    - generic [ref=e593]:
+                      - generic [ref=e594]:
+                        - tablist [ref=e595]:
+                          - tab "OpenAI" [selected] [ref=e596] [cursor=pointer]:
+                            - generic [ref=e597]: OpenAI
+                          - tab "Google Gemini" [ref=e599] [cursor=pointer]:
+                            - generic [ref=e600]: Google Gemini
+                          - tab "Claude (Anthropic)" [ref=e601] [cursor=pointer]:
+                            - generic [ref=e602]: Claude (Anthropic)
+                          - tab "OpenRouter" [ref=e603] [cursor=pointer]:
+                            - generic [ref=e604]: OpenRouter
+                          - tab "Fireworks" [ref=e605] [cursor=pointer]:
+                            - generic [ref=e606]: Fireworks
+                          - tab "Baseten" [ref=e607] [cursor=pointer]:
+                            - generic [ref=e608]: Baseten
+                          - tab "Ollama" [ref=e609] [cursor=pointer]:
+                            - generic [ref=e610]: Ollama
+                          - tab "Azure" [ref=e611] [cursor=pointer]:
+                            - generic [ref=e612]: Azure
+                          - tab "AWS Bedrock" [ref=e613] [cursor=pointer]:
+                            - generic [ref=e614]: AWS Bedrock
+                          - tab "HuggingFace" [ref=e615] [cursor=pointer]:
+                            - generic [ref=e616]: HuggingFace
+                        - button "Copy the contents from the code block" [ref=e619] [cursor=pointer]:
+                          - img [ref=e620]
+                      - tabpanel "OpenAI" [ref=e624]:
+                        - code [ref=e628]:
+                          - generic [ref=e629]: from langchain.chat_models import init_chat_model
+                          - generic [ref=e630]: model = init_chat_model(
+                          - generic [ref=e631]: "\"openai:gpt-5.4\","
+                          - generic [ref=e632]: temperature=0.5,
+                          - generic [ref=e633]: timeout=300,
+                          - generic [ref=e634]: max_tokens=25000,
+                          - generic [ref=e635]: )
+                    - generic [ref=e636]: Depending on the model and provider chosen, initialization parameters may vary; refer to their reference pages for details.
+              - listitem [ref=e637]:
+                - generic [ref=e640]:
+                  - generic [ref=e641]: "4"
+                  - link "Navigate to header" [ref=e643] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e645]
+                - generic [ref=e647]:
+                  - paragraph [ref=e648]: Add memory
+                  - generic [ref=e649]:
+                    - generic [ref=e650]:
+                      - text: Add
+                      - link "memory" [ref=e651] [cursor=pointer]:
+                        - /url: /oss/python/langchain/short-term-memory
+                      - text: to your agent to maintain state across interactions. This allows the agent to remember previous conversations and context.
+                    - generic [ref=e652]:
+                      - button "Copy the contents from the code block" [ref=e655] [cursor=pointer]:
+                        - img [ref=e656]
+                      - code [ref=e662]:
+                        - generic [ref=e663]: from langgraph.checkpoint.memory import InMemorySaver
+                        - generic [ref=e664]: checkpointer = InMemorySaver()
+                    - generic [ref=e665]:
+                      - img "Info" [ref=e667]
+                      - generic [ref=e670]:
+                        - text: In production, use a persistent checkpointer that saves message history to a database. See
+                        - link "Add and manage memory" [ref=e671] [cursor=pointer]:
+                          - /url: /oss/python/langgraph/add-memory#manage-short-term-memory
+                        - text: for more details.
+              - listitem [ref=e672]:
+                - generic [ref=e675]:
+                  - generic [ref=e676]: "5"
+                  - link "Navigate to header" [ref=e678] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e680]
+                - generic [ref=e682]:
+                  - paragraph [ref=e683]: Create and run the agent
+                  - generic [ref=e684]:
+                    - generic [ref=e685]: Now assemble your agent with all the components and run it.
+                    - generic [ref=e686]: "There are two different frameworks for creating agents: LangChain agents and deep agents. Both LangChain and deep agents provide you with fine-grained control over tools, memory, and more. The main difference between both is that deep agents come with a range of commonly useful capabilities already built in, such as planning, file system tools, and subagents."
+                    - generic [ref=e687]: Use deep agents when you want maximum capability with minimal setup; choose LangChain agents when you need fine-grained control.
+                    - generic [ref=e688]:
+                      - img "Warning" [ref=e690]
+                      - generic [ref=e692]:
+                        - generic [ref=e693]: Since the code invokes the model with the entire text from The Great Gatsby, it uses a large amount of tokens.
+                        - generic [ref=e694]: You can view example output in the next step.
+                    - generic [ref=e695]: "Let’s try both:"
+                    - generic [ref=e696]:
+                      - button "Copy the contents from the code block" [ref=e699] [cursor=pointer]:
+                        - img [ref=e700]
+                      - code [ref=e706]:
+                        - generic [ref=e707]: from langchain.agents import create_agent
+                        - generic [ref=e708]: from deepagents import create_deep_agent
+                        - generic [ref=e709]: agent = create_agent(
+                        - generic [ref=e710]: model=model,
+                        - generic [ref=e711]: tools=[fetch_text_from_url],
+                        - generic [ref=e712]: system_prompt=SYSTEM_PROMPT,
+                        - generic [ref=e713]: checkpointer=checkpointer,
+                        - generic [ref=e714]: )
+                        - generic [ref=e715]: deep_agent = create_deep_agent(
+                        - generic [ref=e716]: model=model,
+                        - generic [ref=e717]: tools=[fetch_text_from_url],
+                        - generic [ref=e718]: system_prompt=SYSTEM_PROMPT,
+                        - generic [ref=e719]: checkpointer=checkpointer,
+                        - generic [ref=e720]: )
+                        - generic [ref=e721]: content = f"""Project Gutenberg hosts a full plain-text copy of F. Scott Fitzgerald's The Great Gatsby.
+                        - generic [ref=e722]: "URL: https://www.gutenberg.org/files/64317/64317-0.txt"
+                        - generic [ref=e723]: "Answer as much as you can:"
+                        - generic [ref=e724]: "1) How many lines in the complete Gutenberg file contain the substring `Gatsby` (count lines, not occurrences within a line, each line ends with a line break)."
+                        - generic [ref=e725]: "2) The 1-based line number of the first line in the file that contains `Daisy`."
+                        - generic [ref=e726]: 3) A two-sentence neutral synopsis.
+                        - generic [ref=e727]: Do your best on (1) and (2). If at any point you realize you cannot **verify** an exact answer with
+                        - generic [ref=e728]: "your available tools and reasoning, do not fabricate numbers: use `null` for that field and spell out"
+                        - generic [ref=e729]: "the limitation in `how_you_computed_counts`. If you encounter any errors please report what the error was and what the error message was.\"\"\""
+                        - generic [ref=e730]: agent_result = agent.invoke(
+                        - generic [ref=e731]: "{\"messages\": [{\"role\": \"user\", \"content\": content}]},"
+                        - generic [ref=e732]: "config={\"configurable\": {\"thread_id\": \"great-gatsby-lc\"}},"
+                        - generic [ref=e733]: )
+                        - generic [ref=e734]: deep_agent_result = deep_agent.invoke(
+                        - generic [ref=e735]: "{\"messages\": [{\"role\": \"user\", \"content\": content}]},"
+                        - generic [ref=e736]: "config={\"configurable\": {\"thread_id\": \"great-gatsby-da\"}},"
+                        - generic [ref=e737]: )
+                        - generic [ref=e738]: print(agent_result["messages"][-1].content_blocks)
+                        - generic [ref=e739]: print("\n")
+                        - generic [ref=e740]: print(deep_agent_result["messages"][-1].content_blocks)
+                    - group [ref=e741]:
+                      - generic "Show Full example code" [ref=e742] [cursor=pointer]:
+                        - img [ref=e743]
+                        - paragraph [ref=e745]: Show Full example code
+              - listitem [ref=e746]:
+                - generic [ref=e749]:
+                  - generic [ref=e750]: "6"
+                  - link "Navigate to header" [ref=e752] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e754]
+                - generic [ref=e756]:
+                  - paragraph [ref=e757]: Review the results
+                  - generic [ref=e758]:
+                    - generic [ref=e759]: The results will differ based on the model and the execution.
+                    - generic [ref=e760]:
+                      - tablist [ref=e761]:
+                        - tab "LangChain agents" [selected] [ref=e762] [cursor=pointer]:
+                          - generic [ref=e763]: LangChain agents
+                        - tab "Deep agents" [ref=e764] [cursor=pointer]:
+                          - generic [ref=e765]: Deep agents
+                      - tabpanel [ref=e767]:
+                        - generic [ref=e768]:
+                          - button "Copy the contents from the code block" [ref=e771] [cursor=pointer]:
+                            - img [ref=e772]
+                          - code [ref=e778]:
+                            - generic [ref=e779]: "**1) Number of lines containing `Gatsby`:** `null`"
+                            - generic [ref=e780]: "**2) First line containing `Daisy`:** `null`"
+                            - generic [ref=e781]: "**3) Synopsis:**"
+                            - generic [ref=e782]: The Great Gatsby follows the mysterious millionaire Jay Gatsby and his obsession with reuniting with his former lover, Daisy Buchanan, as narrated by his neighbor Nick Carraway. Set against the backdrop of the Roaring Twenties on Long Island, the novel explores themes of wealth, class, and the elusive nature of the American Dream.
+                            - generic [ref=e783]: "**how_you_computed_counts:**"
+                            - generic [ref=e784]: "I successfully fetched the full text of the eBook using the `fetch_text_from_url` tool. However, because I do not have access to a code execution environment (like Python) or text-processing tools (like `grep`), I cannot deterministically split the text by line breaks, iterate through the thousands of lines, and verify the exact line numbers or match counts. LLMs cannot reliably perform exact line-counting or indexing over massive texts within their context window without external computational tools. As instructed, rather than fabricating or guessing a number, I have output `null` for the exact counts and positions."
+                          - button "See all 10 lines" [ref=e786] [cursor=pointer]:
+                            - img [ref=e787]
+                            - text: See all 10 lines
+                    - generic [ref=e791]: If you look at the output on both tabs, you notice that the LangChain agent provided answers but they are estimates. The agent lacks the tools to answer this question. You may also get errors that the prompt is too long.
+                    - generic [ref=e792]: "The deep agent, on the other hand can:"
+                    - list [ref=e793]:
+                      - listitem [ref=e794]:
+                        - strong [ref=e795]: Plans its approach
+                        - text: using the built-in
+                        - link "write_todos" [ref=e796] [cursor=pointer]:
+                          - /url: /oss/python/deepagents/harness#planning-capabilities
+                          - code [ref=e797]: write_todos
+                        - text: tool to break down the research task.
+                      - listitem [ref=e798]:
+                        - strong [ref=e799]: Loads the file
+                        - text: by calling the
+                        - code [ref=e800]: fetch_text_from_url
+                        - text: tool to gather information.
+                      - listitem [ref=e801]:
+                        - strong [ref=e802]: Manages context
+                        - text: by using file system tools (
+                        - link "grep" [ref=e803] [cursor=pointer]:
+                          - /url: /oss/python/deepagents/harness#virtual-filesystem-access
+                          - code [ref=e804]: grep
+                        - text: and
+                        - link "read_file" [ref=e805] [cursor=pointer]:
+                          - /url: /oss/python/deepagents/harness#virtual-filesystem-access
+                          - code [ref=e806]: read_file
+                        - text: ).
+                      - listitem [ref=e807]:
+                        - strong [ref=e808]: Spawns subagents
+                        - text: as needed to delegate complex subtasks to specialized subagents.
+                    - generic [ref=e809]: For LangChain agents, you must implement more capabilities to get a similar level of service and can customize them along the way as needed.
+            - heading "Navigate to header Trace agent calls" [level=2] [ref=e810]:
+              - link "Navigate to header" [ref=e811] [cursor=pointer]:
+                - /url: "#trace-agent-calls"
+                - img [ref=e813]
+              - generic [ref=e815] [cursor=pointer]: Trace agent calls
+            - generic [ref=e816]:
+              - text: Most interesting applications you build with LangChain make many calls to LLMs. As these applications get more complex, it becomes important to be able to inspect what exactly is going on inside your agent. The best way to do this is with
+              - link "LangSmith" [ref=e817] [cursor=pointer]:
+                - /url: https://smith.langchain.com
+              - text: .
+            - generic [ref=e818]:
+              - text: Sign up for a
+              - link "LangSmith" [ref=e819] [cursor=pointer]:
+                - /url: https://smith.langchain.com
+              - text: "account and set these to start logging traces:"
+            - generic [ref=e820]:
+              - button "Copy the contents from the code block" [ref=e823] [cursor=pointer]:
+                - img [ref=e824]
+              - code [ref=e830]:
+                - generic [ref=e831]: export LANGSMITH_TRACING="true"
+                - generic [ref=e832]: export LANGSMITH_API_KEY="..."
+            - generic [ref=e833]:
+              - text: Once set, run your script again and then inspect what happened during your agent calls on
+              - link "LangSmith" [ref=e834] [cursor=pointer]:
+                - /url: https://smith.langchain.com
+              - text: .
+            - generic [ref=e835]:
+              - img "Tip" [ref=e837]
+              - generic [ref=e840]:
+                - text: To learn more about tracing your agent with LangSmith, see the
+                - link "LangSmith documentation" [ref=e841] [cursor=pointer]:
+                  - /url: /langsmith/trace-with-langchain
+                - text: .
+            - heading "Navigate to header Next steps" [level=2] [ref=e842]:
+              - link "Navigate to header" [ref=e843] [cursor=pointer]:
+                - /url: "#next-steps"
+                - img [ref=e845]
+              - generic [ref=e847] [cursor=pointer]: Next steps
+            - generic [ref=e848]: "You now have agents that can:"
+            - list [ref=e849]:
+              - listitem [ref=e850]:
+                - strong [ref=e851]: Understand context
+                - text: and remember conversations
+              - listitem [ref=e852]:
+                - strong [ref=e853]: Use tools
+                - text: intelligently
+              - listitem [ref=e854]:
+                - strong [ref=e855]: Provide structured responses
+                - text: in a consistent format
+              - listitem [ref=e856]:
+                - strong [ref=e857]: Handle user-specific information
+                - text: through context
+              - listitem [ref=e858]:
+                - strong [ref=e859]: Maintain conversation state
+                - text: across interactions
+              - listitem [ref=e860]:
+                - strong [ref=e861]: Plan, research, and synthesize
+                - text: (deep agents only)
+            - generic [ref=e862]: "Continue with:"
+            - list [ref=e863]:
+              - listitem [ref=e864]:
+                - strong [ref=e865]: LangChain agents
+                - text: ":"
+                - link "Add and manage memory" [ref=e866] [cursor=pointer]:
+                  - /url: /oss/python/langgraph/add-memory#manage-short-term-memory
+                - text: ","
+                - link "deploy to production" [ref=e867] [cursor=pointer]:
+                  - /url: /oss/python/langgraph/deploy
+              - listitem [ref=e868]:
+                - strong [ref=e869]: Deep Agents
+                - text: ":"
+                - link "Customization options" [ref=e870] [cursor=pointer]:
+                  - /url: /oss/python/deepagents/customization
+                - text: ","
+                - link "persistent memory" [ref=e871] [cursor=pointer]:
+                  - /url: /oss/python/deepagents/long-term-memory
+                - text: ","
+                - link "deploy to production" [ref=e872] [cursor=pointer]:
+                  - /url: /oss/python/langgraph/deploy
+            - separator [ref=e873]
+            - generic [ref=e874]:
+              - generic [ref=e875]:
+                - img [ref=e877]
+                - generic [ref=e879]:
+                  - link "Edit this page on GitHub" [ref=e880] [cursor=pointer]:
+                    - /url: https://github.com/langchain-ai/docs/edit/main/src/oss/langchain/quickstart.mdx
+                  - text: or
+                  - link "file an issue" [ref=e881] [cursor=pointer]:
+                    - /url: https://github.com/langchain-ai/docs/issues/new/choose
+                  - text: .
+              - generic [ref=e882]:
+                - img [ref=e884]
+                - generic [ref=e886]:
+                  - link "Connect these docs" [ref=e887] [cursor=pointer]:
+                    - /url: /use-these-docs
+                  - text: to Claude, VSCode, and more via MCP for real-time answers.
+          - generic [ref=e889]:
+            - paragraph [ref=e890]: Was this page helpful?
+            - generic [ref=e892]:
+              - button "Yes" [ref=e893] [cursor=pointer]:
+                - img [ref=e894]
+                - generic [ref=e896]: "Yes"
+              - button "No" [ref=e897] [cursor=pointer]:
+                - img [ref=e898]
+                - generic [ref=e900]: "No"
+        - contentinfo [ref=e901]:
+          - generic [ref=e903]:
+            - link "Docs by LangChain home page light logo" [ref=e905] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e906]: Docs by LangChain home page
+              - img "light logo" [ref=e907]
+            - generic [ref=e908]:
+              - generic [ref=e910]:
+                - paragraph [ref=e911]: Resources
+                - link "Forum" [ref=e912] [cursor=pointer]:
+                  - /url: https://forum.langchain.com/
+                - link "Changelog" [ref=e913] [cursor=pointer]:
+                  - /url: https://changelog.langchain.com/
+                - link "LangChain Academy" [ref=e914] [cursor=pointer]:
+                  - /url: https://academy.langchain.com/
+                - link "Contact Sales" [ref=e915] [cursor=pointer]:
+                  - /url: https://www.langchain.com/contact-sales
+              - generic [ref=e917]:
+                - paragraph [ref=e918]: Company
+                - link "Home" [ref=e919] [cursor=pointer]:
+                  - /url: https://langchain.com/
+                - link "Trust Center" [ref=e920] [cursor=pointer]:
+                  - /url: https://trust.langchain.com/
+                - link "Careers" [ref=e921] [cursor=pointer]:
+                  - /url: https://langchain.com/careers
+                - link "Blog" [ref=e922] [cursor=pointer]:
+                  - /url: https://blog.langchain.com/
+            - generic [ref=e923]:
+              - link "github" [ref=e924] [cursor=pointer]:
+                - /url: https://github.com/langchain-ai
+                - generic [ref=e925]: github
+                - img [ref=e926]
+              - link "x" [ref=e927] [cursor=pointer]:
+                - /url: https://x.com/LangChain
+                - generic [ref=e928]: x
+                - img [ref=e929]
+              - link "linkedin" [ref=e930] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/langchain
+                - generic [ref=e931]: linkedin
+                - img [ref=e932]
+              - link "youtube" [ref=e933] [cursor=pointer]:
+                - /url: https://www.youtube.com/@LangChain
+                - generic [ref=e934]: youtube
+                - img [ref=e935]

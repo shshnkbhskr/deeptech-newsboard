@@ -1,0 +1,5 @@
+[    2761ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[    3991ms] [LOG] Using Svelte compiler version 5.55.4 @ https://svelte.dev/_app/immutable/workers/index-D8PtRzC2.js:0
+[    3992ms] [LOG] Using Svelte compiler version 5.55.4 @ https://svelte.dev/_app/immutable/workers/index-Df-_W0xB.js:88
+[    3994ms] [LOG] running Svelte compiler version %c5.55.4 font-weight: bold @ https://svelte.dev/_app/immutable/workers/index-Df-_W0xB.js:98
+[    4523ms] [LOG] [bundle worker result] {uid: 2, error: null, client: Object, server: null, css: null} @ https://svelte.dev/_app/immutable/workers/index-Df-_W0xB.js:88

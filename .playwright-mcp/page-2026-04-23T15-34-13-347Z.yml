@@ -1,0 +1,5 @@
+- paragraph [ref=e5]:
+  - text: "These articles have moved: Their new home is"
+  - link "https://threejs.org/manual/" [ref=e6] [cursor=pointer]:
+    - /url: https://threejs.org/manual/
+  - text: .

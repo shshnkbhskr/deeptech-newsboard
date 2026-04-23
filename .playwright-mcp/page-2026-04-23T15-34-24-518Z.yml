@@ -1,0 +1,157 @@
+- generic [ref=e2]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - navigation "Primary" [ref=e4]:
+    - link "Svelte" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Docs" [ref=e9] [cursor=pointer]:
+            - /url: /docs
+            - text: Docs
+            - img [ref=e10]
+          - navigation:
+            - generic:
+              - link "Svelte":
+                - /url: /docs/svelte
+              - link "SvelteKit":
+                - /url: /docs/kit
+              - link "CLI":
+                - /url: /docs/cli
+              - link "AI":
+                - /url: /docs/ai
+        - link "Tutorial" [ref=e12] [cursor=pointer]:
+          - /url: /tutorial
+        - link "Packages" [ref=e13] [cursor=pointer]:
+          - /url: /packages
+        - link "Playground" [ref=e14] [cursor=pointer]:
+          - /url: /playground
+        - link "Blog" [ref=e15] [cursor=pointer]:
+          - /url: /blog
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - searchbox "Search" [ref=e18]
+          - generic: Ctrl K
+        - generic [ref=e19]:
+          - link "Discord Chat" [ref=e20] [cursor=pointer]:
+            - /url: /chat
+          - link "Svelte on Bluesky" [ref=e22] [cursor=pointer]:
+            - /url: https://bsky.app/profile/svelte.dev
+          - link "GitHub Organization" [ref=e24] [cursor=pointer]:
+            - /url: https://github.com/sveltejs
+        - button "Toggle font" [ref=e26]
+        - button "Toggle dark mode" [ref=e28]
+  - main [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - group [ref=e33]:
+          - generic "Menu" [ref=e34]:
+            - img [ref=e35]
+        - img [ref=e38]
+        - link "Next exercise" [ref=e40] [cursor=pointer]:
+          - /url: /tutorial/svelte/your-first-component
+          - img [ref=e41]
+        - generic [ref=e43]: Basic Svelte / Introduction / Welcome to Svelte
+        - button "solve" [disabled] [ref=e44]
+        - generic [ref=e45]:
+          - img [ref=e47]
+          - navigation:
+            - generic:
+              - generic:
+                - generic: Toggle Vim mode
+                - checkbox "Toggle Vim mode"
+      - generic [ref=e50]:
+        - generic [ref=e54]:
+          - generic [ref=e56]:
+            - paragraph [ref=e57]: Welcome to the Svelte tutorial! This will teach you everything you need to know to easily build web applications of all sizes, with high performance and a small footprint.
+            - paragraph [ref=e58]:
+              - text: You can also consult the
+              - link "API docs" [ref=e59] [cursor=pointer]:
+                - /url: /docs
+              - text: and visit the
+              - link "playground" [ref=e60] [cursor=pointer]:
+                - /url: /playground
+              - text: ", or — if you're impatient to start hacking on your machine locally — create a project with"
+              - code [ref=e61]: npx sv create
+              - text: .
+            - heading "What is Svelte? permalink" [level=2] [ref=e62]:
+              - generic [ref=e63]: What is Svelte?
+              - link "permalink" [ref=e64] [cursor=pointer]:
+                - /url: "#What-is-Svelte"
+            - paragraph [ref=e65]:
+              - text: Svelte is a tool for building web applications. Like other user interface frameworks, it allows you to build your app
+              - emphasis [ref=e66]: declaratively
+              - text: out of components that combine markup, styles and behaviours.
+            - paragraph [ref=e67]:
+              - text: These components are
+              - emphasis [ref=e68]: compiled
+              - text: into small, efficient JavaScript modules that eliminate overhead traditionally associated with UI frameworks.
+            - paragraph [ref=e69]:
+              - text: You can build your entire app with Svelte (for example, using an application framework like
+              - link "SvelteKit" [ref=e70] [cursor=pointer]:
+                - /url: /docs/kit
+              - text: ", which this tutorial will cover), or you can add it incrementally to an existing codebase. You can also ship components as standalone packages that work anywhere."
+            - heading "How to use this tutorial permalink" [level=2] [ref=e71]:
+              - generic [ref=e72]: How to use this tutorial
+              - link "permalink" [ref=e73] [cursor=pointer]:
+                - /url: "#How-to-use-this-tutorial"
+            - blockquote [ref=e74]:
+              - paragraph [ref=e75]: You'll need to have basic familiarity with HTML, CSS and JavaScript to understand Svelte.
+            - paragraph [ref=e76]: "This tutorial is split into four main parts:"
+            - list [ref=e77]:
+              - listitem [ref=e78]:
+                - link "Basic Svelte" [ref=e79] [cursor=pointer]:
+                  - /url: /tutorial/svelte/welcome-to-svelte
+                - text: (you are here)
+              - listitem [ref=e80]:
+                - link "Advanced Svelte" [ref=e81] [cursor=pointer]:
+                  - /url: /tutorial/svelte/tweens
+              - listitem [ref=e82]:
+                - link "Basic SvelteKit" [ref=e83] [cursor=pointer]:
+                  - /url: /tutorial/kit/introducing-sveltekit
+              - listitem [ref=e84]:
+                - link "Advanced SvelteKit" [ref=e85] [cursor=pointer]:
+                  - /url: /tutorial/kit/optional-params
+            - paragraph [ref=e86]: Each section will present an exercise designed to illustrate a feature. Later exercises build on the knowledge gained in earlier ones, so it's recommended that you go from start to finish. If necessary, you can navigate via the menu above.
+            - paragraph [ref=e87]:
+              - text: If you get stuck, you can click the
+              - code [ref=e88]: solve
+              - text: button in the top right of the screen. (The
+              - code [ref=e89]: solve
+              - text: button is disabled on sections like this one that don't include an exercise.) Try not to rely on it too much; you will learn faster by figuring out where to put each suggested code block and manually typing it in to the editor.
+          - paragraph [ref=e90]:
+            - link "Edit this page on GitHub" [ref=e91] [cursor=pointer]:
+              - /url: https://github.com/sveltejs/svelte.dev/edit/main/apps/svelte.dev/content/tutorial/01-svelte/01-introduction/01-welcome-to-svelte
+              - img [ref=e92]
+              - text: Edit this page on GitHub
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - generic [ref=e96]: previous
+              - generic [ref=e97]: next
+            - link "Your first component" [ref=e99] [cursor=pointer]:
+              - /url: /tutorial/svelte/your-first-component
+        - generic [ref=e101]:
+          - generic [ref=e103]:
+            - list [ref=e106]:
+              - listitem [ref=e107]:
+                - button "src" [ref=e108]
+              - listitem [ref=e109]:
+                - button "App.svelte" [ref=e110]
+            - generic [ref=e115]:
+              - generic [ref=e117]:
+                - generic [ref=e118]: "1"
+                - generic [ref=e119]: "2"
+              - textbox [ref=e122]:
+                - generic [ref=e123]: <h1>Welcome!</h1>
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - button "reload" [ref=e129]
+              - textbox "URL" [disabled] [ref=e130]: /
+              - button "toggle terminal" [ref=e131]
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - iframe [ref=e137]:
+                  
+                - generic [ref=e139]: "! loading Svelte compiler..."
+              - img [ref=e141]

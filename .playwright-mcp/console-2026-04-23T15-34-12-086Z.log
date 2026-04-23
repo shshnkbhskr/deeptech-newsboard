@@ -1,0 +1,9 @@
+[    1141ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://threejsfundamentals.org/contributors.js:0
+[    1223ms] [ERROR] ReferenceError: contributors is not defined
+    at showContributors (https://threejsfundamentals.org/threejs/lessons/resources/lesson.js:26:35)
+    at https://threejsfundamentals.org/threejs/lessons/resources/lesson.js:38:1
+    at https://threejsfundamentals.org/threejs/lessons/resources/lesson.js:61:2 @ https://threejsfundamentals.org/threejs/lessons/resources/lesson.js:34
+[    1226ms] ReferenceError: type is not defined
+    at addScript (https://threejsfundamentals.org/:322:19)
+    at https://threejsfundamentals.org/:332:3
+    at https://threejsfundamentals.org/:339:2

@@ -1,0 +1,3 @@
+[   12832ms] [ERROR] TypeError: t.requestAdapterInfo is not a function
+    at https://static.reo.dev/334496741e114fd/reo.js:2:260548
+    at async Promise.all (index 3) @ https://static.reo.dev/334496741e114fd/reo.js:1
